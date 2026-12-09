@@ -2,7 +2,7 @@
   "manifest_version": "1",
   "vendor": "freedi",
   "model": "plus4",
-  "updated": "2026-12-08T19:58:23.117000Z",
+  "updated": "2026-12-09T19:41:49.121000Z",
   "macros": [
     {
       "macro_name": "_SILICON_WIPE",

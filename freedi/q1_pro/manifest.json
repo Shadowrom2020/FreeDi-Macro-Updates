@@ -2,7 +2,7 @@
   "manifest_version": "1",
   "vendor": "freedi",
   "model": "q1_pro",
-  "updated": "2026-12-08T19:58:23.116000Z",
+  "updated": "2026-12-09T19:41:49.121000Z",
   "macros": [
     {
       "macro_name": "beep_on",
