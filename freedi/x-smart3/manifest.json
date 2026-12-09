@@ -2,7 +2,7 @@
   "manifest_version": "1",
   "vendor": "freedi",
   "model": "x-smart3",
-  "updated": "2026-12-08T19:58:23.116000Z",
+  "updated": "2026-12-09T19:41:49.120000Z",
   "macros": [
     {
       "macro_name": "_Z_CLEARANCE",
